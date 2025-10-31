@@ -1,0 +1,26 @@
+<resources>
+    <!--
+    This string is used for square devices and overridden by hello_world in
+    values-round/strings.xml for round devices.
+    -->
+    <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+
+    <!-- 앱 이름(예시) -->
+    <string name="app_name">Sleeping Monitor</string>
+
+    <!-- 예시 리소스들 -->
+    <string name="ConnectedToHS">Connected to Health Service</string>
+    <string name="outputWarning">Warning: Contact lost</string>
+    <string name="MeasurementFailed">Measurement failed</string>
+    <string name="MeasurementSuccessful">Measurement successful: %1$s mV</string>
+    <string name="MeasurementUpdate">Time left: %1$d sec, ECG: %2$s mV</string>
+    <string name="ConnectionError">Connection error</string>
+    <string name="PermissionDeniedRationale">Sensor permission denied</string>
+    <string name="NoECGSupport">ECG is not supported on this device</string>
+    <string name="NoPermission">No Permission</string>
+    <string name="SDKPolicyError">SDK Policy Error</string>
+    <string name="NoHealthPlatformError">No Health Platform Installed</string>
+    <string name="ConnectionEnded">Connection End</string>
+    <string name="outputMeasuring">Measuring…</string>
+    <string name="outputStart">Click Start to begin measurement</string>
+</resources>

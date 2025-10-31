@@ -1,0 +1,38 @@
+## This file must *NOT* be checked into Version Control Systems,
+# as it contains information specific to your local configuration.
+#
+# Location of the SDK. This is only used by Gradle.
+# For customization when using a Version Control System, please read the
+# header note.
+
+# Copy this file to local.properties and fill in your actual values
+# DO NOT commit local.properties to version control!
+
+# Android SDK location (required)
+# Example for macOS: /Users/username/Library/Android/sdk
+# Example for Windows: C\:\\Users\\username\\AppData\\Local\\Android\\sdk
+# Example for Linux: /home/username/Android/sdk
+sdk.dir=
+
+# Backend API URL (required)
+# The base URL for your backend server
+# Examples:
+#   - Development: http://192.168.1.100:8080
+#   - Staging: https://staging-api.example.com
+#   - Production: https://api.example.com
+BASE_URL=
+
+# Android Keystore Configuration (required for signing)
+# Path to your keystore file
+# Example: /Users/username/keystores/my-app-keystore.jks
+# Note: Use absolute path or path relative to project root
+KEYSTORE_FILE=
+
+# Keystore password
+KEYSTORE_PASSWORD=
+
+# Key alias name
+KEY_ALIAS=
+
+# Key password
+KEY_PASSWORD=
